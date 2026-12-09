@@ -1,23 +1,23 @@
-# Oentrix Intelligence
+# Book Me Any Time
 
-Oentrix Intelligence — AI tool by Oentrix.
+Book Me Any Time by Oentrix.
 
 ## About
 
-The live site presents Oentrix Intelligence as an intelligent AI workspace with a chat interface. Visitors can start a new chat, ask questions, attach an image or use voice controls, and the homepage links to login and registration for saving projects and history.
+The live site presents Book Me Any Time as trusted local assistance services in Bangladesh. Its homepage helps visitors search services, choose a city, open a service, confirm details and track request status, with help and support ticket links.
 
 ## Features / Services
 
-- AI chat workspace with a new chat option
-- Ask questions or ask to create a photo from the message box
-- Image attachment in the chat interface
-- Voice chat mode and voice input controls
-- New project creation
-- Login and registration for saving projects, search and history
+- Home, hospital, family and document assistance
+- Property, personal, delivery and maintenance assistance
+- Service search with city and category filters
+- How it works and request status tracking sections
+- Store and marketplace links from the homepage
+- Help, support tickets and contact options
 
 ## Website
 
-[https://intelligence.oentrix.com](https://intelligence.oentrix.com)
+[https://bookme.oentrix.com](https://bookme.oentrix.com)
 
 ## Repository structure
 
